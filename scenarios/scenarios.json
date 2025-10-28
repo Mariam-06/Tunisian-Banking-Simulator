@@ -1,0 +1,23 @@
+{
+  "name": "Branch Competition & 2028 Macro",
+  "events": {
+    "2027": [
+      {
+        "type": "competitor_branch",
+        "pull_strength": 0.2,
+        "geo_scope": {
+          "governorates": [
+            "SFAX"
+          ]
+        }
+      }
+    ],
+    "2028": [
+      {
+        "type": "macro_shock",
+        "sat_drop": 0.02,
+        "rate_delta": 0.5
+      }
+    ]
+  }
+}

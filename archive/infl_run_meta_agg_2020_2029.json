@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2025-08-18T18:15:40Z",
+  "scenario_path": "scenarios\\scenarios_inflation_shock.json",
+  "years": 10,
+  "out_prefix": "infl_",
+  "seed": 42,
+  "replications": 1,
+  "corp_csv": "data/synthetic_corporate_aug.csv",
+  "python": "3.11.6",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "model_file": "C:\\Users\\Mariam\\Desktop\\client_simulation\\simulation\\model.py",
+  "agents_file": "C:\\Users\\Mariam\\Desktop\\client_simulation\\simulation\\agents.py",
+  "event_years": []
+}

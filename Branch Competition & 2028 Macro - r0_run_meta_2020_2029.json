@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2025-08-22T12:22:51Z",
+  "scenario_path": "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\_tmp_scenarios\\Branch_Competition_2028_Macro.json",
+  "scenario_name": "Branch Competition 2028 Macro",
+  "years": 10,
+  "out_prefix": "Branch Competition & 2028 Macro - r0_",
+  "seed": 2025,
+  "replications": 1,
+  "corp_csv": "data\\synthetic_corporate_aug.csv",
+  "doctors_csv": "data\\synthetic_doctors.csv",
+  "python": "3.11.6",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "model_file": "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\simulation\\model.py",
+  "agents_file": "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\simulation\\agents.py",
+  "event_years": [
+    2027,
+    2028
+  ]
+}

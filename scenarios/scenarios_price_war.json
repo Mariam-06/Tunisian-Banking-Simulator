@@ -1,0 +1,36 @@
+{
+  "name": "Price War",
+  "events": {
+    "2026": [
+      {
+        "type": "price_change",
+        "rate_delta": -0.4
+      }
+    ],
+    "2027": [
+      {
+        "type": "competitor_branch",
+        "pull_strength": 0.18,
+        "geo_scope": {
+          "governorates": [
+            "TUNIS"
+          ]
+        }
+      }
+    ],
+    "2028": [
+      {
+        "type": "product_launch",
+        "product": "DigitalSavings",
+        "target": [
+          "retail"
+        ],
+        "campaign_uplift": 0.03,
+        "apr_bonus_bps": 25,
+        "min_takeup": {
+          "retail": 0.01
+        }
+      }
+    ]
+  }
+}

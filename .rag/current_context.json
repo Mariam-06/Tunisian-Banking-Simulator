@@ -1,0 +1,16 @@
+{
+  "current_scenario": "price_war",
+  "scenario_prefixes": [
+    "price war",
+    "price_war",
+    "price-war",
+    "price - war"
+  ],
+  "legacy_context": {
+    "current_prefix": "Price War - r2_",
+    "preferred_files": [
+      "Price War - r2_sim_results_2020_2029.csv",
+      "Price War - r2_run_meta_2020_2029.json"
+    ]
+  }
+}

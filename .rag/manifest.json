@@ -1,0 +1,106 @@
+{
+  "files": {
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Baseline (No Events) - r0_run_meta_2020_2029.json": {
+      "size": 702,
+      "mtime": 1755889307,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Baseline (No Events) - r1_run_meta_2020_2029.json": {
+      "size": 702,
+      "mtime": 1755893507,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Baseline (No Events) - r2_run_meta_2020_2029.json": {
+      "size": 702,
+      "mtime": 1755897912,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Branch Competition & 2028 Macro - r0_run_meta_2020_2029.json": {
+      "size": 760,
+      "mtime": 1755865371,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Branch Competition & 2028 Macro - r1_run_meta_2020_2029.json": {
+      "size": 760,
+      "mtime": 1755868992,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Branch Competition & 2028 Macro - r2_run_meta_2020_2029.json": {
+      "size": 760,
+      "mtime": 1755872570,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Inflation Shock - r0_run_meta_2020_2029.json": {
+      "size": 716,
+      "mtime": 1755878480,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Inflation Shock - r1_run_meta_2020_2029.json": {
+      "size": 716,
+      "mtime": 1755882101,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Inflation Shock - r2_run_meta_2020_2029.json": {
+      "size": 716,
+      "mtime": 1755885792,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Price War - r0_run_meta_2020_2029.json": {
+      "size": 709,
+      "mtime": 1755902925,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Price War - r1_run_meta_2020_2029.json": {
+      "size": 709,
+      "mtime": 1755907258,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\Price War - r2_run_meta_2020_2029.json": {
+      "size": 709,
+      "mtime": 1755911567,
+      "chunks": 14,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\scenarios\\scenarios.json": {
+      "size": 403,
+      "mtime": 1755801323,
+      "chunks": 2,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\scenarios\\scenarios_alt.json": {
+      "size": 650,
+      "mtime": 1755801323,
+      "chunks": 3,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\scenarios\\scenarios_inflation_shock.json": {
+      "size": 314,
+      "mtime": 1755801323,
+      "chunks": 2,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\scenarios\\scenarios_none.json": {
+      "size": 55,
+      "mtime": 1755801323,
+      "chunks": 0,
+      "indexed_at": 1756295844
+    },
+    "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\scenarios\\scenarios_price_war.json": {
+      "size": 651,
+      "mtime": 1755801323,
+      "chunks": 3,
+      "indexed_at": 1756295844
+    }
+  }
+}

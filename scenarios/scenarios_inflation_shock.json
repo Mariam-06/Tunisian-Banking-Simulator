@@ -1,0 +1,19 @@
+{
+  "name": "Inflation Shock",
+  "events": {
+    "2026": [
+      {
+        "type": "macro_shock",
+        "sat_drop": 0.035,
+        "rate_delta": 0.6
+      }
+    ],
+    "2027": [
+      {
+        "type": "digital_disruption",
+        "delta_dm": 0.015,
+        "target": "all"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2025-08-23T00:00:58Z",
+  "scenario_path": "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\_tmp_scenarios\\Price_War.json",
+  "scenario_name": "Price War",
+  "years": 10,
+  "out_prefix": "Price War - r1_",
+  "seed": 2026,
+  "replications": 1,
+  "corp_csv": "data\\synthetic_corporate_aug.csv",
+  "doctors_csv": "data\\synthetic_doctors.csv",
+  "python": "3.11.6",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "model_file": "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\simulation\\model.py",
+  "agents_file": "C:\\Users\\Mariam\\Desktop\\client_simulationOld - Copy\\simulation\\agents.py",
+  "event_years": [
+    2026,
+    2027,
+    2028
+  ]
+}

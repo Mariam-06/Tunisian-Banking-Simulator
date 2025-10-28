@@ -1,0 +1,10 @@
+{
+  "generated_at": "2025-08-23T01:12:48Z",
+  "years": 10,
+  "start_year": 2020,
+  "replications": 3,
+  "seed": 2025,
+  "mode": "FULL",
+  "scenarios_count": 5,
+  "note": "Each per-scenario file remains with its friendly prefix; this file aggregates all."
+}
